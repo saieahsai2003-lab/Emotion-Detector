@@ -1,4 +1,4 @@
-# Emotion Detector
+# Final Project
 
 This project is an AI-based Emotion Detection application built using Python and Flask.
 
@@ -10,4 +10,4 @@ This project is an AI-based Emotion Detection application built using Python and
 - Deployed using Flask
 
 ## Author
-saiesh m
+Saiesh M
